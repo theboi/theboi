@@ -4,6 +4,10 @@ Currently a student in Singapore, passionate about creating all-things-tech to i
 
 ---
 
+| [theboi/Swarm](https://github.com/theboi/Swarm) |
+| :-: |
+| <a href="https://github.com/theboi/Swarm"><img src="https://github.com/theboi/theboi/raw/main/DISPLAY.jpg" alt="theboi/Swarm" title="theboi/Swarm" width="200" height="200"></a> |
+
 
 
 ---
